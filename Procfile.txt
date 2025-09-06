@@ -1,0 +1,1 @@
+web: gunicorn fabric_dashboard_ui:app.server
